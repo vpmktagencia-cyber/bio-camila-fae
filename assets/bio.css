@@ -1,0 +1,112 @@
+/* Camila Faé · bio link · sistema maison */
+@font-face{font-family:'Bodoni Moda';font-weight:400 900;font-display:swap;src:url('fontes/BodoniModa.ttf') format('truetype')}
+@font-face{font-family:'Instrument Serif';font-display:swap;src:url('fontes/InstrumentSerif.ttf') format('truetype')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-display:swap;src:url('fontes/InstrumentSerif-Italic.ttf') format('truetype')}
+@font-face{font-family:'Pinyon Script';font-display:swap;src:url('fontes/PinyonScript.ttf') format('truetype')}
+@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url('fontes/DMSans-VF.ttf') format('truetype')}
+
+:root{
+  --vinho:rgb(59,13,21);--bordo:rgb(110,31,44);--marfim:rgb(239,233,223);--rosa:rgb(226,191,196);--preto:rgb(11,9,9);
+  --marfim-70:rgba(239,233,223,.72);--marfim-40:rgba(239,233,223,.4);--marfim-15:rgba(239,233,223,.15);
+  --display:'Bodoni Moda',Didot,'Times New Roman',serif;
+  --serif:'Instrument Serif',Georgia,serif;
+  --script:'Pinyon Script',cursive;
+  --ff:'DM Sans',system-ui,sans-serif;
+  --lado:clamp(20px,6vw,56px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--preto);color:var(--marfim);font-family:var(--ff);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;min-height:100vh}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 var(--lado)}
+
+/* topo com foto */
+.capa{position:relative;min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.capa img.foto{position:absolute;left:0;right:0;bottom:0;top:124px;width:100%;height:calc(100% - 124px);object-fit:cover;object-position:center 12%}
+.capa::after{content:"";position:absolute;left:0;right:0;bottom:0;top:124px;background:linear-gradient(180deg,rgba(11,9,9,.25) 0%,rgba(11,9,9,0) 30%,rgba(59,13,21,.55) 68%,var(--preto) 100%)}
+.capa .wrap{position:relative;z-index:2;width:100%;padding-bottom:28px}
+.marca{position:absolute;top:0;left:0;right:0;height:124px;z-index:3;display:flex;align-items:center;justify-content:center;background:var(--preto)}
+.marca img{width:140px;height:auto}
+.marca.mini img{width:44px}
+
+.sobre{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--rosa);margin-bottom:14px}
+h1,.titulo{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.16em;line-height:1.18;font-size:clamp(26px,7.4vw,40px)}
+.titulo .script,h1 .script{font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.45em;color:var(--rosa);line-height:.6;display:inline-block;margin-left:-.12em;transform:translateY(.08em)}
+.lead{font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--marfim-70);margin-top:16px}
+.lead em{font-style:italic;color:var(--marfim)}
+
+/* botões da bio */
+.links{display:flex;flex-direction:column;gap:12px;padding:28px 0 8px}
+.link{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;padding:20px 22px;border:1px solid var(--marfim-15);background:rgba(110,31,44,.18);transition:background .35s ease,border-color .35s ease}
+.link:hover,.link:focus-visible{background:var(--bordo);border-color:var(--bordo);outline:none}
+.link span.t{font-family:var(--display);text-transform:uppercase;letter-spacing:.12em;font-size:13px;line-height:1.5}
+.link span.s{display:block;font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:16px;color:var(--marfim-70);margin-top:2px}
+.link .seta{font-family:var(--serif);font-size:22px;color:var(--rosa);flex:none}
+.link.destaque{background:var(--marfim);color:var(--vinho);border-color:var(--marfim)}
+.link.destaque span.s{color:var(--bordo)}
+.link.destaque .seta{color:var(--bordo)}
+.link.destaque:hover{background:var(--rosa);border-color:var(--rosa)}
+
+/* páginas internas */
+.topo{padding:22px 0;display:flex;align-items:center;justify-content:space-between}
+.topo a.volta{font-size:11px;letter-spacing:.28em;text-transform:uppercase;text-decoration:none;color:var(--marfim-70)}
+.topo img{width:40px;height:auto}
+.hero-int{position:relative}
+.hero-int img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-int .wrap{padding-top:34px}
+section{padding:56px 0 8px}
+section + section{border-top:1px solid var(--marfim-15);margin-top:48px}
+.rotulo{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--rosa);margin-bottom:16px}
+h2{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(20px,5.6vw,28px);line-height:1.3;margin-bottom:18px}
+h2 .script{font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.5em;color:var(--rosa);line-height:.6;display:inline-block;transform:translateY(.08em)}
+p{color:var(--marfim-70)}
+p + p{margin-top:14px}
+.frase{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.35;color:var(--marfim);margin:8px 0}
+.frase small{display:block;font-family:var(--ff);font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--rosa);margin-top:14px}
+
+.modulos{list-style:none;counter-reset:m}
+.modulos li{counter-increment:m;padding:22px 0;border-top:1px solid var(--marfim-15);display:grid;grid-template-columns:44px 1fr;gap:6px 14px}
+.modulos li:last-child{border-bottom:1px solid var(--marfim-15)}
+.modulos li::before{content:"0" counter(m);font-family:var(--display);font-size:14px;letter-spacing:.1em;color:var(--rosa);padding-top:3px}
+.modulos h3{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.3;color:var(--marfim)}
+.modulos p{grid-column:2;font-size:15px}
+
+.lista{list-style:none}
+.lista li{padding:14px 0 14px 26px;position:relative;border-top:1px solid var(--marfim-15);color:var(--marfim-70)}
+.lista li:last-child{border-bottom:1px solid var(--marfim-15)}
+.lista li::before{content:"";position:absolute;left:2px;top:25px;width:10px;height:1px;background:var(--rosa)}
+
+.oferta{margin:56px 0 0;padding:40px 28px;background:var(--vinho);border:1px solid rgba(226,191,196,.22);text-align:center}
+.oferta .preco{font-family:var(--display);font-size:46px;letter-spacing:.04em;line-height:1;margin:14px 0 6px;color:var(--marfim)}
+.oferta .preco small{font-size:.42em;letter-spacing:.2em;vertical-align:.9em;margin-right:6px;color:var(--rosa)}
+.oferta p{font-size:15px}
+
+.btn{display:block;width:100%;text-align:center;text-decoration:none;cursor:pointer;border:1px solid var(--marfim);background:var(--marfim);color:var(--vinho);font-family:var(--display);text-transform:uppercase;letter-spacing:.2em;font-size:13px;padding:20px 24px;margin-top:26px;transition:background .3s ease,border-color .3s ease,color .3s ease}
+.btn:hover,.btn:focus-visible{background:var(--rosa);border-color:var(--rosa);outline:none}
+.btn.vazado{background:transparent;color:var(--marfim);border-color:var(--marfim-40)}
+.btn.vazado:hover{background:var(--bordo);border-color:var(--bordo)}
+
+/* formulário */
+form{margin-top:10px}
+.campo{margin-top:20px}
+.campo label{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--rosa);margin-bottom:8px}
+.campo input,.campo textarea,.campo select{width:100%;background:transparent;border:0;border-bottom:1px solid var(--marfim-40);color:var(--marfim);font-family:var(--serif);font-size:20px;padding:8px 0 10px;border-radius:0;-webkit-appearance:none;appearance:none;transition:border-color .3s ease}
+.campo textarea{min-height:110px;resize:vertical;line-height:1.4}
+.campo input:focus,.campo textarea:focus{outline:none;border-bottom-color:var(--rosa)}
+.campo input::placeholder,.campo textarea::placeholder{color:rgba(239,233,223,.3);font-style:italic}
+.campo input[type=date]{color-scheme:dark}
+.duplo{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.aviso{font-size:13px;color:var(--marfim-40);margin-top:16px}
+
+footer{padding:64px 0 40px;text-align:center}
+footer img{width:34px;margin:0 auto 18px;opacity:.85}
+footer .assina{font-family:var(--script);font-size:30px;color:var(--rosa);line-height:1}
+footer p{font-size:12px;letter-spacing:.14em;color:var(--marfim-40);margin-top:14px}
+footer a{text-decoration:none}
+
+@media (min-width:760px){
+  .capa{min-height:86vh}
+  .hero-int img{aspect-ratio:16/10}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

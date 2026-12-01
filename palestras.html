@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Palestras · Camila Faé</title>
+<meta name="description" content="Contrate Camila Faé para palestras em congressos, empresas e eventos. Peça um orçamento.">
+<meta name="theme-color" content="#0B0909">
+<meta property="og:title" content="Palestras · Camila Faé">
+<meta property="og:image" content="assets/fotos/camila-06-terno-vermelho.jpg">
+<link rel="icon" type="image/png" href="assets/simbolo-offwhite.png">
+<link rel="stylesheet" href="assets/bio.css">
+</head>
+<body>
+
+<div class="wrap topo">
+  <a class="volta" href="index.html">&larr; Voltar</a>
+  <img src="assets/simbolo-offwhite.png" alt="Camila Faé">
+</div>
+
+<header class="hero-int">
+  <img src="assets/fotos/camila-06-terno-vermelho.jpg" alt="Camila Faé de terno vermelho">
+  <div class="wrap">
+    <p class="rotulo">Palestras · Congressos, empresas e eventos</p>
+    <h1 class="titulo">Deserto é lugar de <span class="script">passagem</span></h1>
+    <p class="lead">Uma palestrante que fala de dores que viveu, não de teoria. <em>Identificação, inspiração e esperança.</em></p>
+    <a class="btn" href="#orcamento">Pedir orçamento</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <p class="rotulo">A palestrante</p>
+    <p>Camila Faé é técnica em prótese dentária há 18 anos, mãe, mulher de fé e comunicadora. No palco, conta como atravessou o deserto e voltou para mostrar o caminho: da roça ao laboratório digital, do fundo do poço ao renascimento.</p>
+    <p>Em pé, andando, com humor quando cabe e voz firme quando o assunto é sério. Não vende vida perfeita. Mostra o processo real.</p>
+  </section>
+
+  <section>
+    <p class="rotulo">Temas</p>
+    <h2>Uma história, vários <span class="script">palcos</span></h2>
+    <ol class="modulos" style="margin-top:22px">
+      <li><h3>Deserto é lugar de passagem</h3><p>Motivacional. Reconstrução, coragem e fé. A palestra-assinatura, para congressos e grandes eventos.</p></li>
+      <li><h3>Presença com delicadeza</h3><p>Posicionamento feminino. Imagem, postura e roupa como ferramentas de autoridade e respeito.</p></li>
+      <li><h3>A única mulher entre 19 homens</h3><p>Carreira na prótese. Para eventos de prótese e odontologia: carreira, qualidade de vida e a mulher num meio masculino.</p></li>
+      <li><h3>Coletivos de mulheres</h3><p>Para empresas. Um encontro para que as mulheres se sintam respeitadas, acolhidas e com vontade de recomeçar.</p></li>
+    </ol>
+  </section>
+
+  <section id="orcamento">
+    <p class="rotulo">Pedido de orçamento</p>
+    <h2>Vamos conversar sobre o seu <span class="script">evento</span></h2>
+    <p>Conte o público, a data prevista e o objetivo do encontro. A resposta vem com os formatos possíveis.</p>
+
+    <form id="form-orcamento" action="https://formsubmit.co/camilafae15@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Novo pedido de orçamento de palestra · Camila Faé">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="campo-next" value="obrigado.html">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="campo"><label for="nome">Nome</label><input id="nome" name="Nome" type="text" required autocomplete="name" placeholder="Seu nome completo"></div>
+      <div class="campo"><label for="empresa">Empresa ou instituição</label><input id="empresa" name="Empresa / instituição" type="text" required autocomplete="organization" placeholder="Onde será o evento"></div>
+      <div class="campo"><label for="cargo">Cargo</label><input id="cargo" name="Cargo" type="text" autocomplete="organization-title" placeholder="Sua função"></div>
+      <div class="campo"><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="nome@empresa.com.br"></div>
+      <div class="campo"><label for="whats">WhatsApp</label><input id="whats" name="WhatsApp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000"></div>
+      <div class="campo"><label for="cidade">Cidade do evento</label><input id="cidade" name="Cidade" type="text" required placeholder="Cidade e estado"></div>
+      <div class="duplo">
+        <div class="campo"><label for="data">Data prevista</label><input id="data" name="Data prevista" type="date"></div>
+        <div class="campo"><label for="pessoas">Nº de pessoas</label><input id="pessoas" name="Número de pessoas" type="number" min="1" inputmode="numeric" placeholder="Ex.: 200"></div>
+      </div>
+      <div class="campo"><label for="tema">Tema ou objetivo</label><input id="tema" name="Tema / objetivo" type="text" required placeholder="O que o evento quer provocar"></div>
+      <div class="campo"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="Mensagem" placeholder="Público, formato, duração, o que mais quiser contar"></textarea></div>
+
+      <button class="btn" type="submit">Enviar pedido de orçamento</button>
+      <p class="aviso">Seus dados vão direto para a equipe da Camila e são usados apenas para responder ao seu pedido.</p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <img src="assets/simbolo-offwhite.png" alt="">
+  <div class="assina">Camila Faé</div>
+  <p><a href="index.html">Todos os links</a></p>
+</footer>
+
+<script>
+  document.getElementById('campo-next').value = new URL('obrigado.html', location.href).href;
+</script>
+</body>
+</html>

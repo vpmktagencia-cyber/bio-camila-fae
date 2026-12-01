@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+  /* ===== TROCAR AQUI quando o pagamento estiver configurado =====
+     Por enquanto o botão abre o WhatsApp da Camila com a mensagem pronta. */
+  const CHECKOUT_URL = 'https://wa.me/5527999007400?text=' + encodeURIComponent('Quero o curso de moda');
+</script>
+<title>Curso de Moda · Camila Faé</title>
+<meta name="description" content="Curso de moda e imagem da Camila Faé por R$ 49,90. Para mulheres que querem se vestir com autoridade sem deixar de ser femininas.">
+<meta name="theme-color" content="#0B0909">
+<meta property="og:title" content="Curso de Moda · Camila Faé">
+<meta property="og:image" content="assets/fotos/camila-01-alfaiataria-branca.jpg">
+<link rel="icon" type="image/png" href="assets/simbolo-offwhite.png">
+<link rel="stylesheet" href="assets/bio.css">
+</head>
+<body>
+
+<div class="wrap topo">
+  <a class="volta" href="index.html">&larr; Voltar</a>
+  <img src="assets/simbolo-offwhite.png" alt="Camila Faé">
+</div>
+
+<header class="hero-int">
+  <img src="assets/fotos/camila-01-alfaiataria-branca.jpg" alt="Camila Faé de alfaiataria branca">
+  <div class="wrap">
+    <p class="rotulo">Curso de moda e imagem</p>
+    <h1 class="titulo">Vestida de <span class="script">autoridade</span></h1>
+    <p class="lead">Para você se posicionar e se vestir com autoridade e respeito, <em>sem deixar de ser feminina.</em></p>
+    <a class="btn js-checkout" href="#">Quero o curso</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <p class="frase">“Eu já fui a única mulher entre 19 homens numa sala. Naquele dia eu entendi que a roupa fala antes de mim.”<small>Camila Faé</small></p>
+  </section>
+
+  <section>
+    <p class="rotulo">O que você aprende</p>
+    <h2>Do espelho ao <span class="script">look</span> pronto</h2>
+    <p>Aulas curtas, gravadas, com uma parte de conversa, uma prática e algo que você leva pronto para o seu dia.</p>
+    <ol class="modulos" style="margin-top:26px">
+      <li><h3>Quem você é quando entra na sala</h3><p>Antes da roupa, a identidade. As três palavras que você quer que digam de você quando sai de uma sala.</p></li>
+      <li><h3>As cores que acendem e as que apagam</h3><p>Como olhar o rosto no espelho, montar a sua cartela pessoal e escolher a sua cor de assinatura.</p></li>
+      <li><h3>O guarda-roupa que trabalha por você</h3><p>Menos peças, mais combinações. Caimento antes de marca e a pergunta certa antes de cada compra.</p></li>
+      <li><h3>Vestir para o lugar</h3><p>A mesma mulher na reunião, no palco, no laboratório, no evento e no jantar. Ser levada a sério sem endurecer.</p></li>
+      <li><h3>Acessórios, sapato e bolsa</h3><p>O que finaliza o look: um ponto de destaque por vez e o par que leva a mesma roupa do casual ao formal.</p></li>
+      <li><h3>Montar looks com o que você tem</h3><p>Uma peça, três looks: dia, trabalho e noite. E como fotografar cada um com o celular.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <p class="rotulo">Para quem é</p>
+    <h2>Para a mulher que quer <span class="script">ocupar</span> o próprio lugar</h2>
+    <ul class="lista">
+      <li>Mulheres que trabalham em ambiente masculino, como a odontologia e a prótese.</li>
+      <li>Quem quer ser respeitada pela imagem sem precisar endurecer ou se apagar.</li>
+      <li>Quem sente que o guarda-roupa está cheio e mesmo assim não tem o que vestir.</li>
+      <li>Mulheres que querem voltar a se reconhecer no espelho.</li>
+    </ul>
+    <p style="margin-top:22px">Quem ensina não é consultora de moda. É uma mulher que atravessou um meio masculino e aprendeu a ocupar o próprio lugar. Ninguém sai se sentindo errada: cada aluna sai com uma imagem que é dela.</p>
+  </section>
+
+  <div class="oferta">
+    <p class="rotulo" style="margin:0">Acesso ao curso completo</p>
+    <div class="preco"><small>R$</small>49,90</div>
+    <p>Seis módulos gravados, para assistir no seu ritmo.</p>
+    <a class="btn js-checkout" href="#">Quero o curso</a>
+  </div>
+
+</main>
+
+<footer class="wrap">
+  <img src="assets/simbolo-offwhite.png" alt="">
+  <div class="assina">Camila Faé</div>
+  <p><a href="index.html">Todos os links</a></p>
+</footer>
+
+<script>
+  document.querySelectorAll('.js-checkout').forEach(function (a) {
+    a.href = CHECKOUT_URL; a.target = '_blank'; a.rel = 'noopener';
+  });
+</script>
+</body>
+</html>
