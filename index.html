@@ -4,57 +4,148 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Camila Faé · Links</title>
-<meta name="description" content="Camila Faé: técnica em prótese dentária, palestrante e mentora. Curso de moda, mentoria de prótese e palestras.">
-<meta name="theme-color" content="#0B0909">
-<meta property="og:title" content="Camila Faé">
-<meta property="og:description" content="Curso de moda, mentoria de prótese e palestras.">
+<meta name="description" content="Camila Faé: palestrante, mentora e técnica em prótese dentária há 18 anos. Cursos de facetas e lentes, mentoria, palestras e curso de moda.">
+<meta name="theme-color" content="#3B0D15">
+<meta property="og:title" content="Camila Faé · Palestrante, mentora e prótese dentária">
+<meta property="og:description" content="18 anos de prótese, uma história de renascimento. Deserto é lugar de passagem.">
 <meta property="og:image" content="assets/fotos/camila-07-terno-branco-sentada.jpg">
 <link rel="icon" type="image/png" href="assets/simbolo-offwhite.png">
 <link rel="stylesheet" href="assets/bio.css">
 <script>
-  /* ===== TROCAR AQUI: endereço do site da Camila ===== */
+  /* ===== TROCAR AQUI quando o domínio camilafae.com.br estiver no ar ===== */
   const SITE_URL = 'https://vpmktagencia-cyber.github.io/site-camila-fae/';
+  const WHATS = 'https://wa.me/5527999007400?text=';
 </script>
+<style>
+  body{background:var(--vinho)}
+  .fundo{position:fixed;inset:0;z-index:-1;background:
+    radial-gradient(120% 70% at 50% 0%,rgba(110,31,44,.55) 0%,rgba(59,13,21,0) 60%),
+    linear-gradient(180deg,var(--vinho) 0%,#1E070B 55%,var(--preto) 100%)}
+  .fundo::after{content:"";position:absolute;inset:0;background:url(assets/grao.png);opacity:.06;mix-blend-mode:overlay}
+
+  /* topo */
+  .topo-bio{padding:34px 0 0;text-align:center}
+  .topo-bio .logo{width:132px;margin:0 auto}
+  .retrato{position:relative;margin:30px auto 0;width:min(78vw,330px);aspect-ratio:4/5;border-radius:999px 999px 0 0;overflow:hidden;
+    box-shadow:0 30px 60px rgba(0,0,0,.45);outline:1px solid rgba(239,233,223,.22);outline-offset:8px}
+  .retrato img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+  .assinatura{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--rosa);margin-top:30px}
+  .frase{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.14em;line-height:1.25;font-size:clamp(24px,7vw,34px);margin-top:14px}
+  .frase .script{font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.55em;color:var(--rosa);display:block;line-height:.9;margin-top:4px}
+  .apoio{font-family:var(--serif);font-size:19px;line-height:1.45;color:var(--marfim-70);margin:14px auto 0;max-width:22em}
+
+  /* botões */
+  .links{padding-top:34px}
+  .link{border-radius:2px;background:rgba(239,233,223,.04);backdrop-filter:blur(4px)}
+  .link .num{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--rosa);flex:none;width:22px}
+  .link span.t{flex:1}
+  .link.destaque .num{color:var(--bordo)}
+  .selo{display:inline-block;font-family:var(--ff);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;background:var(--bordo);color:var(--marfim);padding:3px 8px;margin-bottom:8px}
+
+  /* vídeo */
+  .video{margin-top:44px;text-align:center}
+  .video .rotulo{margin-bottom:10px}
+  .video h2{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2;text-transform:none;letter-spacing:0}
+  .video h2 em{font-style:italic;color:var(--rosa)}
+  .tela{position:relative;margin:22px auto 0;width:min(72vw,300px);aspect-ratio:9/16;overflow:hidden;border:1px solid var(--marfim-15);background:#000}
+  .tela video{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* contatos */
+  .contatos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:44px}
+  .contatos a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:16px 4px;border:1px solid var(--marfim-15);
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--marfim-70);transition:background .35s ease,color .35s ease}
+  .contatos a:hover,.contatos a:focus-visible{background:var(--bordo);color:var(--marfim);outline:none}
+  .contatos svg{width:22px;height:22px;fill:none;stroke:var(--rosa);stroke-width:1.4}
+
+  .rodape{text-align:center;padding:52px 0 44px}
+  .rodape img{width:38px;margin:0 auto 14px;opacity:.85}
+  .rodape .lema{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--marfim-70);letter-spacing:0;text-transform:none}
+  .rodape a{display:inline-block;margin-top:10px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--rosa);text-decoration:none}
+
+  /* entrada suave */
+  @media (prefers-reduced-motion:no-preference){
+    .sobe{opacity:0;transform:translateY(18px);animation:sobe .9s cubic-bezier(.22,1,.36,1) forwards}
+    @keyframes sobe{to{opacity:1;transform:none}}
+  }
+</style>
 </head>
 <body>
+<div class="fundo" aria-hidden="true"></div>
 
-<header class="capa">
-  <div class="marca"><img src="assets/principal-offwhite.svg" alt="Camila Faé"></div>
-  <img class="foto" src="assets/fotos/camila-07-terno-branco-sentada.jpg" alt="Camila Faé sentada, de terno branco">
-  <div class="wrap">
-    <p class="sobre">Prótese · Palco · Moda</p>
-    <h1>Presença com <span class="script">delicadeza</span></h1>
-    <p class="lead">Técnica em prótese dentária há 18 anos, palestrante e mentora. <em>Deserto é lugar de passagem.</em></p>
+<header class="wrap topo-bio">
+  <img class="logo sobe" src="assets/principal-offwhite.svg" alt="Camila Faé">
+  <div class="retrato sobe" style="animation-delay:.12s">
+    <img src="assets/fotos/camila-07-terno-branco-sentada.jpg" alt="Camila Faé sentada, de terno branco">
   </div>
+  <p class="assinatura sobe" style="animation-delay:.24s">Palestrante · Mentora · Prótese dentária</p>
+  <h1 class="frase sobe" style="animation-delay:.32s">Deserto é lugar de <span class="script">passagem</span></h1>
+  <p class="apoio sobe" style="animation-delay:.4s">18 anos de prótese, uma história de renascimento.</p>
 </header>
 
 <main class="wrap">
   <nav class="links" aria-label="Links da Camila">
-    <a class="link destaque" href="curso-moda.html">
-      <span class="t">Conheça o curso de moda<span class="s">Vestir para ocupar o seu lugar</span></span>
+    <a class="link destaque sobe" style="animation-delay:.5s" data-whats="Olá, Camila! Quero entrar na lista de espera do curso de facetas e lentes." href="#">
+      <span class="num">01</span>
+      <span class="t"><span class="selo">Curso carro-chefe</span><br>Curso de facetas e lentes<span class="s">Entre na lista de espera</span></span>
       <span class="seta" aria-hidden="true">&rarr;</span>
     </a>
-    <a class="link" href="mentoria.html">
-      <span class="t">Consulte a mentoria de prótese<span class="s">Eu pego na mão do aluno e o guio</span></span>
+    <a class="link sobe" style="animation-delay:.58s" data-site="cursos.html" href="#">
+      <span class="num">02</span>
+      <span class="t">Cursos e mentoria<span class="s">Zircônia, Evolux, imersão e mentoria individual</span></span>
       <span class="seta" aria-hidden="true">&rarr;</span>
     </a>
-    <a class="link" href="palestras.html">
-      <span class="t">Contrate a Camila para uma palestra<span class="s">Congressos, empresas e eventos</span></span>
+    <a class="link sobe" style="animation-delay:.66s" data-site="palestras.html" href="#">
+      <span class="num">03</span>
+      <span class="t">Palestras<span class="s">Para congressos, empresas e eventos</span></span>
       <span class="seta" aria-hidden="true">&rarr;</span>
     </a>
-    <a class="link" id="link-site" href="https://camilafae.com.br" target="_blank" rel="noopener">
-      <span class="t">Acesse o site da Camila<span class="s">A história inteira</span></span>
+    <a class="link sobe" style="animation-delay:.74s" href="curso-moda.html">
+      <span class="num">04</span>
+      <span class="t">Curso de moda e imagem<span class="s">Vestida de autoridade</span></span>
+      <span class="seta" aria-hidden="true">&rarr;</span>
+    </a>
+    <a class="link sobe" style="animation-delay:.82s" data-site="marcas.html" href="#">
+      <span class="num">05</span>
+      <span class="t">Marcas e parcerias<span class="s">Para marcas alinhadas à minha história</span></span>
       <span class="seta" aria-hidden="true">&rarr;</span>
     </a>
   </nav>
+
+  <section class="video" aria-label="Vídeo de apresentação">
+    <p class="rotulo">Prazer, Camila</p>
+    <h2>Em um minuto, <em>quem eu sou.</em></h2>
+    <div class="tela">
+      <video controls playsinline preload="none" poster="assets/video/prazer-camila-capa.jpg">
+        <source src="assets/video/prazer-camila.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <nav class="contatos" aria-label="Contatos">
+    <a data-whats="Olá, Camila! Vim pelo Instagram." href="#">
+      <svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 1-.4 1.4c-3.6.4-7.7-3.7-7.3-7.3L10.2 7l1 2z"/></svg>WhatsApp</a>
+    <a href="mailto:camilafae15@gmail.com">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6.5l8.5 7 8.5-7"/></svg>E-mail</a>
+    <a href="https://youtube.com/@camila.fae" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9v6l5-3z"/></svg>YouTube</a>
+    <a data-site="" href="#">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>Site</a>
+  </nav>
 </main>
 
-<footer class="wrap">
+<footer class="wrap rodape">
   <img src="assets/simbolo-offwhite.png" alt="">
-  <div class="assina">Camila Faé</div>
-  <p>Linhares, Espírito Santo<br><a href="https://instagram.com/camilaafae" target="_blank" rel="noopener">@camilaafae</a></p>
+  <p class="lema">Nenhuma dor é o fim da história.</p>
+  <a href="https://instagram.com/camilaafae" target="_blank" rel="noopener">@camilaafae</a>
 </footer>
 
-<script>document.getElementById('link-site').href = SITE_URL;</script>
+<script>
+  document.querySelectorAll('[data-site]').forEach(function (a) {
+    a.href = SITE_URL + a.dataset.site; a.target = '_blank'; a.rel = 'noopener';
+  });
+  document.querySelectorAll('[data-whats]').forEach(function (a) {
+    a.href = WHATS + encodeURIComponent(a.dataset.whats); a.target = '_blank'; a.rel = 'noopener';
+  });
+</script>
 </body>
 </html>
